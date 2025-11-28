@@ -1,0 +1,6 @@
+9       https://www.bbc.com/
+9       https://www.alquds.co.uk/
+https://www.alquds.co.uk/multimedia/
+
+4       https://www.aljazeera.net/
+5       https://element-plus.org/en-US/component/table#table

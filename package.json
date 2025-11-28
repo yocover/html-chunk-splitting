@@ -1,0 +1,21 @@
+{
+  "name": "html-splitting-tool",
+  "version": "1.0.0",
+  "description": "## 项目镜像源配置",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install-browser": "npx puppeteer browsers install chrome --base-url https://npmmirror.com/mirrors/chrome-for-testing"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsdom": "^24.0.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.394",
+    "pdftohtmljs": "^0.6.0",
+    "puppeteer": "^24.30.0",
+    "single-file-cli": "^2.0.80"
+  }
+}
